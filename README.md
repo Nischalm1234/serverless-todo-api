@@ -1,0 +1,1 @@
+"A serverless To-Do List REST API built with AWS API Gateway, Lambda (Python), and DynamoDB."
